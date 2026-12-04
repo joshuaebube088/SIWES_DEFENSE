@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+      <header class="site-header" id="home">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Nexora Institute home">
+        <span class="brand-mark">N</span>
+        <span>NEXORA <small>INSTITUTE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="./index.html">Home</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#schedule">Schedules</a>
+        <a href="#instructors">Instructors</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small btn-gradient nav-apply" href="./signin.html">Sign in <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+      <section class="register-section" id="register">
+      <div class="container register-layout">
+        <div class="register-copy"><span class="section-kicker">YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to start<br>learning?</h2><p>Take the first step towards your dream career. Choose a programme and send us your interest.</p><ul><li>✓ Expert-led training</li><li>✓ Practical projects</li><li>✓ Supportive learning community</li></ul></div>
+        <form class="register-form" id="registrationForm">
+          <div class="form-heading"><div><span class="section-kicker">REGISTRATION</span><h2>Apply to Nexora</h2><p>Complete the form and our team will get in touch.</p></div><span class="form-step">01 / 01</span></div>
+          <div class="form-grid">
+            <label>Full name<input type="text" name="fullName" placeholder="Enter your full name" required minlength="2"></label>
+            <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+            <label>Phone number<input type="tel" name="phone" placeholder="+234 800 000 0000" required></label>
+            <label>Choose a programme<select name="programme" required><option value="">Select programme</option><option>Full Stack Development</option><option>Backend Development</option><option>Frontend Development</option><option>UI/UX Design</option><option>Data Analysis</option><option>Digital Marketing</option><option>Cybersecurity</option></select></label>
+            <label class="full-field">Preferred schedule<select name="schedule" required><option value="">Select preferred schedule</option><option>Weekday morning</option><option>Weekday afternoon</option><option>Weekend</option><option>Flexible / discuss with me</option></select></label>
+          </div>
+          <button class="btn btn-gradient submit-btn" type="submit">Submit Registration <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+          <p class="form-disclaimer">Demo form: submissions are not sent to a server. Connect a backend or form service to receive applications.</p>
+        </form>
+      </div>
+    </section>
+</body>
+</html>
